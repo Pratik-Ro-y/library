@@ -2,9 +2,7 @@
 
 A static, responsive multi-page Book Bank site built with plain HTML, CSS and JavaScript.
 
-## Run it
 
-Keep the files below together in one folder, then open `index.html` in a browser. The Discover page is `home.html`; the other page links are connected from the navigation.
 
 ## Files
 
