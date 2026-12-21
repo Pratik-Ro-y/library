@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Discover a community-powered library. Borrow a book, pass one along, and keep great stories moving.">
+  <title>Book Bank — good books find new homes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="home.html" aria-label="Book Bank home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 10.5c5.2-1.8 9.5-.8 13 2.1v18c-3.5-2.9-7.8-3.9-13-2.1v-18Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M33 10.5c-5.2-1.8-9.5-.8-13 2.1v18c3.5-2.9 7.8-3.9 13-2.1v-18Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10.5 15.5c2.3-.5 4.3-.2 6.1.7M10.5 20c2.3-.5 4.3-.2 6.1.7M29.5 15.5c-2.3-.5-4.3-.2-6.1.7M29.5 20c-2.3-.5-4.3-.2-6.1.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+        <span class="brand-copy"><span class="brand-name">bookbank</span><span class="brand-caption">THE SHARED SHELF</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="main-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="home.html" aria-current="page">Discover</a>
+        <a href="collect.html">Collection</a>
+        <a href="Donate.html">Donate a book</a>
+        <a href="about.html">Our story</a>
+      </nav>
+      <div class="header-actions"><a class="text-link" href="login.html">Log in</a><a class="btn btn-dark btn-small" href="index.html#join">Join free <span class="arrow-mark" aria-hidden="true">↗</span></a></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="home-hero page-container">
+      <div class="home-hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> A little local magic</div>
+        <h1>Good books<br>keep finding<br><em>new homes.</em></h1>
+        <p class="home-hero-lede">A neighborhood library built on sharing. Find a story to take home, then pass a favorite on when you’re done.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="collect.html">Browse the collection <span class="arrow-mark" aria-hidden="true">↗</span></a>
+          <a class="btn btn-quiet" href="#how-it-works">How it works <span class="circle-arrow" aria-hidden="true">↓</span></a>
+        </div>
+        <div class="reader-proof">
+          <div class="avatar-stack" aria-hidden="true"><span>AR</span><span>MK</span><span>JS</span><span>+</span></div>
+          <p><strong>1,200+ readers</strong><br>sharing more than stories</p>
+        </div>
+      </div>
+      <div class="home-hero-visual">
+        <div class="hero-photo-frame">
+          <img src="pexels-polona-mitar-osolnik-899667-1837726.jpg" alt="Sunlit floors and winding staircases in a welcoming modern library" fetchpriority="high">
+          <span class="photo-label">A PLACE FOR EVERY STORY <span>EST. 2024</span></span>
+        </div>
+        <div class="floating-note note-books"><span class="note-icon" aria-hidden="true">✳</span><span><strong>8,400+</strong><small>books in circulation</small></span></div>
+        <div class="floating-note note-neighborhood"><span class="note-pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M19 10.2c0 5.2-7 11.1-7 11.1S5 15.4 5 10.2a7 7 0 1 1 14 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.7"/></svg></span><span><strong>Close to home</strong><small>Shared by your neighbors</small></span></div>
+      </div>
+    </section>
+
+    <section class="metrics-band page-container" aria-label="Book Bank at a glance">
+      <div class="metric-intro"><span class="eyebrow"><span class="eyebrow-dot"></span> More than a book club</span><p>Little exchanges<br>make a big difference.</p></div>
+      <div class="metric"><strong>8.4k</strong><span>books ready to roam</span></div>
+      <div class="metric"><strong>1.2k</strong><span>curious local readers</span></div>
+      <div class="metric"><strong>14</strong><span>neighborhood circles</span></div>
+    </section>
+
+    <section class="steps-section" id="how-it-works">
+      <div class="page-container">
+        <div class="section-heading-row">
+          <div><div class="eyebrow"><span class="eyebrow-dot"></span> The simple part</div><h2>Reading is better<br><em>when it goes around.</em></h2></div>
+          <p>We make it easy to turn the books you love into the stories your neighbors haven’t found yet.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-number">01</span><span class="step-icon step-icon-sage" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M7 8.5c4.2-1.4 7.9-.6 11 1.7v18c-3.1-2.3-6.8-3.1-11-1.7v-18ZM29 8.5c-4.2-1.4-7.9-.6-11 1.7v18c3.1-2.3 6.8-3.1 11-1.7v-18Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span><h3>Find your next read</h3><p>Browse books shared by readers nearby. Your next favorite might be around the corner.</p><a href="collect.html" class="step-link">Explore the shelves <span aria-hidden="true">↗</span></a></article>
+          <article class="step-card"><span class="step-number">02</span><span class="step-icon step-icon-peach" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M18 29s-11-6.2-11-14.3A5.8 5.8 0 0 1 18 11a5.8 5.8 0 0 1 11 3.7C29 22.8 18 29 18 29Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M18 11v12M13.5 17h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><h3>Pass a favorite along</h3><p>Give a well-loved book a new chapter. Every donation keeps a good story in motion.</p><a href="Donate.html" class="step-link">Share a book <span aria-hidden="true">↗</span></a></article>
+          <article class="step-card"><span class="step-number">03</span><span class="step-icon step-icon-yellow" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M7 26.5c3.5-5.5 6.5-5.5 10 0s6.5 5.5 10 0M9 13.5h18M18 7v18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="18" r="12" stroke="currentColor" stroke-width="1.5"/></svg></span><h3>Make it a habit</h3><p>Meet readers, trade recommendations and make a tiny, lovely difference together.</p><a href="about.html" class="step-link">Meet the community <span aria-hidden="true">↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section page-container">
+      <div class="section-heading-row featured-heading">
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span> From the shared shelf</div><h2>Good things are<br><em>going places.</em></h2></div>
+        <a class="btn btn-outline" href="collect.html">See all books <span class="arrow-mark" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="featured-books">
+        <article class="featured-book">
+          <a class="book-cover cover-garden" href="collect.html" aria-label="Browse The Secret Garden"><span class="cover-edition">BOOK BANK · NO. 014</span><span class="cover-illustration" aria-hidden="true"></span><span class="cover-title">THE<br>SECRET<br>GARDEN</span><span class="cover-author">F. H. BURNETT</span></a>
+          <div class="featured-book-meta"><span>FICTION · CLASSIC</span><h3>The Secret Garden</h3><p>Frances Hodgson Burnett</p></div>
+        </article>
+        <article class="featured-book">
+          <a class="book-cover cover-sweetgrass" href="collect.html" aria-label="Browse Braiding Sweetgrass"><span class="cover-edition">BOOK BANK · NO. 082</span><span class="cover-illustration" aria-hidden="true"></span><span class="cover-title">BRAIDING<br><em>SWEETGRASS</em></span><span class="cover-author">ROBIN WALL KIMMERER</span></a>
+          <div class="featured-book-meta"><span>NATURE · NONFICTION</span><h3>Braiding Sweetgrass</h3><p>Robin Wall Kimmerer</p></div>
+        </article>
+        <article class="featured-book">
+          <a class="book-cover cover-midnight" href="collect.html" aria-label="Browse The Midnight Library"><span class="cover-edition">BOOK BANK · NO. 107</span><span class="cover-illustration" aria-hidden="true"></span><span class="cover-title">THE<br>MIDNIGHT<br>LIBRARY</span><span class="cover-author">MATT HAIG</span></a>
+          <div class="featured-book-meta"><span>FICTION · CONTEMPORARY</span><h3>The Midnight Library</h3><p>Matt Haig</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-cta page-container">
+      <div class="home-cta-inner"><div><span class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> Your shelf is waiting</span><h2>Ready to see<br>where a story takes you?</h2></div><div class="home-cta-action"><p>Come for one book. Stay for the people who love them.</p><a class="btn btn-lime" href="index.html#join">Join Book Bank <span class="arrow-mark" aria-hidden="true">↗</span></a></div><span class="cta-spark" aria-hidden="true">✳</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main page-container">
+      <div class="footer-brand-block"><a class="brand brand-footer" href="home.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 10.5c5.2-1.8 9.5-.8 13 2.1v18c-3.5-2.9-7.8-3.9-13-2.1v-18ZM33 10.5c-5.2-1.8-9.5-.8-13 2.1v18c3.5-2.9 7.8-3.9 13-2.1v-18Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span class="brand-copy"><span class="brand-name">bookbank</span><span class="brand-caption">THE SHARED SHELF</span></span></a><p>A community-powered library<br>for people who love a good story.</p></div>
+      <div class="footer-links"><div><span class="footer-label">EXPLORE</span><a href="collect.html">The collection</a><a href="Donate.html">Donate a book</a><a href="about.html">Our story</a></div><div><span class="footer-label">YOUR ACCOUNT</span><a href="index.html#join">Join Book Bank</a><a href="login.html">Log in</a><a href="about.html#faq">FAQs</a></div></div>
+    </div>
+    <div class="footer-bottom page-container"><span>© <span data-current-year>2026</span> Book Bank. Made for readers, by readers.</span><span>Pass a story on <span aria-hidden="true">↗</span></span></div>
+  </footer>
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

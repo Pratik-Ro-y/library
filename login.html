@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Log in to your Book Bank reader account.">
+  <title>Log in — Book Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="login.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="login">
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="home.html" aria-label="Book Bank home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 10.5c5.2-1.8 9.5-.8 13 2.1v18c-3.5-2.9-7.8-3.9-13-2.1v-18Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M33 10.5c-5.2-1.8-9.5-.8-13 2.1v18c3.5-2.9 7.8-3.9 13-2.1v-18Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10.5 15.5c2.3-.5 4.3-.2 6.1.7M10.5 20c2.3-.5 4.3-.2 6.1.7M29.5 15.5c-2.3-.5-4.3-.2-6.1.7M29.5 20c-2.3-.5-4.3-.2-6.1.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><span class="brand-copy"><span class="brand-name">bookbank</span><span class="brand-caption">THE SHARED SHELF</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav class="main-nav" id="primary-nav" aria-label="Primary navigation"><a href="home.html">Discover</a><a href="collect.html">Collection</a><a href="Donate.html">Donate a book</a><a href="about.html">Our story</a></nav>
+    <div class="header-actions"><a class="text-link" href="index.html#join">New here?</a><a class="btn btn-dark btn-small" href="index.html#join">Join free <span class="arrow-mark" aria-hidden="true">↗</span></a></div>
+  </div></header>
+
+  <main class="login-main page-container">
+    <section class="login-welcome"><div class="eyebrow"><span class="eyebrow-dot"></span> Welcome back</div><h1>Your next<br>good read is<br><em>right here.</em></h1><p>Pick up where you left off, revisit your saved books and find something new for the ride home.</p><div class="login-note"><span class="login-note-icon" aria-hidden="true">✳</span><span><strong>Small note about this preview</strong><br>Accounts are kept locally in this browser. There’s no online sign-in service connected.</span></div></section>
+    <section class="login-card" aria-labelledby="login-heading"><span class="mini-kicker">THE SHARED SHELF</span><h2 id="login-heading">Come on in.</h2><p>Log in with the account you created on this device.</p>
+      <form class="form-stack" data-login-form novalidate>
+        <div class="form-field"><label for="login-email">Email address</label><input id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+        <div class="form-field"><label for="login-password">Password</label><div class="password-wrap"><input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required><button class="password-toggle" type="button" data-password-toggle="login-password" aria-label="Show password">Show</button></div></div>
+        <button class="btn btn-primary btn-full form-submit" type="submit">Log in to Book Bank <span class="arrow-mark" aria-hidden="true">↗</span></button>
+        <p class="form-feedback" data-form-feedback role="status" aria-live="polite" hidden></p>
+      </form>
+      <p class="auth-switch">New to the shared shelf? <a href="index.html#join">Create a free account</a></p>
+      <div class="login-card-bottom"><span>✳</span> Passwords are hashed in this browser for this demo. Nothing is sent anywhere.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer compact-footer"><div class="footer-inner page-container"><a class="brand brand-footer" href="home.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M7 10.5c5.2-1.8 9.5-.8 13 2.1v18c-3.5-2.9-7.8-3.9-13-2.1v-18ZM33 10.5c-5.2-1.8-9.5-.8-13 2.1v18c3.5 2.9 7.8 3.9 13 2.1v-18Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span class="brand-copy"><span class="brand-name">bookbank</span><span class="brand-caption">THE SHARED SHELF</span></span></a><p>Good books deserve another reader.</p><span class="footer-copyright">© <span data-current-year>2026</span> Book Bank</span></div></footer>
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
