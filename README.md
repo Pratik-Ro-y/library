@@ -20,4 +20,3 @@ Keep the files below together in one folder, then open `index.html` in a browser
 - `script.js` — mobile navigation, demo account flow, book requests and donation form
 - `pexels-polona-mitar-osolnik-899667-1837726.jpg` — supplied library photo used by the site
 
-The sample book list and impact numbers are illustrative. Replace them with your real books and community figures before publishing. Forms and accounts in this static prototype are stored in browser local storage only; there is no server, actual library reservation, or scheduled pickup connected.
